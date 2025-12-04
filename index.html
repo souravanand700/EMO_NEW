@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emo-Gaze Robot</title>
+    <!-- Minimal blank favicon (actual file is in /public to avoid 404s) -->
+    <link rel="icon" href="/favicon.ico" />
+    <style>
+      body { margin: 0; overflow: hidden; background-color: #0f0518; }
+      /* Custom glow effects for the OLED look */
+      .eye-glow {
+        box-shadow: 0 0 60px 10px rgba(139, 92, 246, 0.3), inset 0 0 20px rgba(0,0,0,0.2);
+      }
+      .pupil-shine {
+        background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.4) 20%, transparent 50%);
+      }
+    </style>
+    <!-- Vite entry: mounts the React app from index.tsx (bundled React, no CDN/importmap needed) -->
+    <script type="module" src="/index.tsx"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
